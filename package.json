@@ -1,0 +1,16 @@
+{
+  "name": "resqnet-backend",
+  "version": "1.0.0",
+  "description": "RESQNET Emergency Response Management System - Node.js, Express & MongoDB Atlas Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/api.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "mongoose": "^6.12.8"
+  }
+}
